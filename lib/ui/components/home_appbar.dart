@@ -4,6 +4,7 @@ import 'package:free2play/app/app_images/app_images.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/svg.dart';
+import 'package:free2play/ui/widgets/custom_asset_image.dart';
 import 'package:get/get.dart';
 
 class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
@@ -70,9 +71,10 @@ class HomeAppBar extends StatelessWidget implements PreferredSizeWidget {
               bottom: maxWidth > 600 ? 0 : 10,
               top: maxWidth > 600 ? 7 : 0,
             ),
-            child: SvgPicture.asset(
-              AppImages.logo,
+            child: CustomAssetsImage(
+              imagePath: AppImages.logo,
               height: 40,
+              width: 100,
             ),
           ),
           actions: [

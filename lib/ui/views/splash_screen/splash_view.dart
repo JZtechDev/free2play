@@ -28,7 +28,7 @@ class SplashVIew extends GetView<SplashController> {
                     crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
                       const SizedBox.shrink(),
-                      SvgPicture.asset(AppImages.logo, height: 150.h),
+                      Image.asset(AppImages.logo, height: 150.h),
                     ]),
               ),
             );
@@ -44,7 +44,7 @@ class SplashVIew extends GetView<SplashController> {
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     const SizedBox.shrink(),
-                    SvgPicture.asset(AppImages.logo, height: 150.h),
+                    Image.asset(AppImages.logo, height: 150.h),
                     const CircularProgressIndicator(
                       color: AppColors.primary,
                     )

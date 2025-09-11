@@ -7,7 +7,7 @@ import 'dart:math';
 import 'package:free2play/app/app_colors/app_colors.dart';
 import 'package:free2play/app/textstyles/textstyle.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:flutter_svg/svg.dart';
+import 'package:free2play/ui/widgets/custom_asset_image.dart';
 import 'package:get/get.dart';
 
 class TopContainer extends GetView<AuthenticationController> {
@@ -37,9 +37,10 @@ class TopContainer extends GetView<AuthenticationController> {
                                 (1 - controller.scaleAnimation.value / 1.5)
                             : -Get.height *
                                 (1 - controller.scaleAnimation.value / 1.3)),
-                    child: SvgPicture.asset(
-                      AppImages.logo,
+                    child: CustomAssetsImage(
+                      imagePath: AppImages.logo,
                       height: AppSizing.isMobile(context) ? 300.h : 150.h,
+                      width: AppSizing.isMobile(context) ? 150.h : 150.h,
                     ),
                   ),
                 ),

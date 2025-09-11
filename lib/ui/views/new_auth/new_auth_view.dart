@@ -3,6 +3,7 @@ import 'package:free2play/app/app_sizings.dart';
 import 'package:free2play/app/textstyles/textstyle.dart';
 import 'package:free2play/core/imports/imports.dart';
 import 'package:free2play/ui/views/new_auth/basic_info_view.dart';
+import 'package:free2play/ui/widgets/custom_asset_image.dart';
 import 'package:free2play/ui/widgets/primary_button.dart';
 import 'package:flutter_svg/svg.dart';
 
@@ -21,7 +22,11 @@ class NewAuthView extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.start,
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              SvgPicture.asset(AppImages.logo, width: 200.w),
+              CustomAssetsImage(
+                imagePath: AppImages.logo,
+                height: 120,
+                width: 250,
+              ),
               verticalSpace(30.h),
               Padding(
                 padding: EdgeInsets.symmetric(horizontal: Get.width * 0.1),

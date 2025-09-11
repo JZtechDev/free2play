@@ -5,6 +5,7 @@ import 'package:free2play/core/imports/imports.dart';
 import 'package:free2play/ui/views/new_auth/controller/register_controller.dart';
 import 'package:free2play/ui/views/team_name/widgets/team_name_lines.dart';
 import 'package:free2play/ui/views/two_factor_auth/controllers/two_factor_auth_controller.dart';
+import 'package:free2play/ui/widgets/custom_asset_image.dart';
 import 'package:free2play/ui/widgets/primary_button.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:pinput/pinput.dart';
@@ -29,8 +30,8 @@ class TwoFactorOtpView extends GetView<TwoFactorAuthController> {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   verticalSpace(maxWidth > 600 ? 50.h : 100.h),
-                  SvgPicture.asset(
-                    AppImages.logo,
+                  CustomAssetsImage(
+                    imagePath: AppImages.logo,
                     height: maxWidth > 600 ? 65.h : 50.h,
                     width: maxWidth > 600 ? 65.w : 50.w,
                   ),

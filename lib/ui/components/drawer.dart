@@ -8,6 +8,7 @@ import 'package:free2play/core/imports/imports.dart';
 import 'package:free2play/ui/views/home/controller/home_controller.dart';
 import 'package:free2play/ui/views/monthly_leaderboard/monthly_leaderboard.dart';
 import 'package:free2play/ui/views/play_sportypick/leaderboard_sportyplay.dart';
+import 'package:free2play/ui/widgets/custom_asset_image.dart';
 import 'package:free2play/ui/widgets/primary_button.dart';
 import 'package:flutter_svg/svg.dart';
 
@@ -81,8 +82,8 @@ class _DrawerViewState extends State<DrawerView>
           children: [
             FadeTransition(
               opacity: fadeAnimation,
-              child: SvgPicture.asset(
-                AppImages.logo,
+              child: CustomAssetsImage(
+                imagePath: AppImages.logo,
                 height: 40.h,
                 width: 40.w,
               ),

@@ -5,6 +5,7 @@ import 'package:free2play/core/imports/imports.dart';
 import 'package:free2play/ui/views/authentication/controller/otp_controller.dart';
 import 'package:free2play/ui/views/authentication/widgtes/auth%20forms/otp_form.dart';
 import 'package:free2play/ui/views/team_name/widgets/team_name_lines.dart';
+import 'package:free2play/ui/widgets/custom_asset_image.dart';
 import 'package:free2play/ui/widgets/primary_button.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
@@ -28,8 +29,8 @@ class OtpView extends GetView<OtpController> {
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: [
                   verticalSpace(maxWidth > 600 ? 50.h : 100.h),
-                  SvgPicture.asset(
-                    AppImages.logo,
+                  CustomAssetsImage(
+                    imagePath: AppImages.logo,
                     height: maxWidth > 600 ? 65.h : 50.h,
                     width: maxWidth > 600 ? 65.w : 50.w,
                   ),
